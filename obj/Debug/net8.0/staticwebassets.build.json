@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "ANpO+0vLRVr+ucK5BENEh6X3wa55eJxo1RTf4x6pwJI=",
+  "Source": "DockerTrainingMay26App",
+  "BasePath": "_content/DockerTrainingMay26App",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
