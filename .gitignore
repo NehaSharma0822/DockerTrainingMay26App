@@ -1,0 +1,27 @@
+# Build folders
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# VS Code
+.vscode/
+
+# Git
+.git/
+
+# Environment variables
+.env
+
+# Logs
+logs/
+
+# Docker
+sql_backup.tar.gz
+
+# OS files
+Thumbs.db
+.DS_Store
